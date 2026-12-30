@@ -1,0 +1,37 @@
+{
+ "test_images_with_twin_in_train": [
+  429,
+  600
+ ],
+ "changes": {
+  "unchanged": {
+   "genuine_flagged": 0.016666666666666666,
+   "forged_caught": 0.8966666666666666,
+   "auc": 0.9903222222222222
+  },
+  "JPEG quality 90": {
+   "genuine_flagged": 1.0,
+   "forged_caught": 1.0,
+   "auc": 0.5424222222222221
+  },
+  "JPEG quality 75": {
+   "genuine_flagged": 1.0,
+   "forged_caught": 1.0,
+   "auc": 0.7184444444444444
+  },
+  "20% brighter": {
+   "genuine_flagged": 1.0,
+   "forged_caught": 1.0,
+   "auc": 0.623811111111111
+  },
+  "rotated 2 degrees": {
+   "genuine_flagged": 1.0,
+   "forged_caught": 1.0,
+   "auc": 0.6753666666666666
+  }
+ },
+ "photo_swap_caught": {
+  "with_patch": 0.9566666666666667,
+  "without_patch": 0.013333333333333334
+ }
+}
