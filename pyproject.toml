@@ -9,8 +9,10 @@ description = "Tamper detection for ID cards: pixel forensics plus signed-data c
 requires-python = ">=3.10"
 license = "MIT"
 dependencies = [
+  # Exact version on purpose: the published results use this text reader, and 1.4 misreads some genuine cards.
+  "rapidocr-onnxruntime==1.2.3",
   "torch>=2.2", "numpy>=1.26", "opencv-python-headless>=4.9", "pillow>=10.1", "scikit-learn>=1.4",
-  "segno>=1.6", "zxing-cpp>=2.2", "rapidocr-onnxruntime>=1.2.3", "cryptography>=42",
+  "segno>=1.6", "zxing-cpp>=2.2", "cryptography>=42",
   "fastapi>=0.110", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9",
 ]
 
