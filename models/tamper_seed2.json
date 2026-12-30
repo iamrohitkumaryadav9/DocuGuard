@@ -1,0 +1,106 @@
+[
+ {
+  "epoch": 0,
+  "loss": 1.2313544980483486,
+  "val_card_auc": 0.6873722222222222,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.648,
+   "digit_edit": 0.756,
+   "field_retype": 0.879,
+   "field_splice": 0.836,
+   "photo_blend": 0.72,
+   "photo_swap": 0.769
+  }
+ },
+ {
+  "epoch": 1,
+  "loss": 0.9418481145677845,
+  "val_card_auc": 0.7683499999999999,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.706,
+   "digit_edit": 0.919,
+   "field_retype": 0.927,
+   "field_splice": 0.879,
+   "photo_blend": 0.724,
+   "photo_swap": 0.893
+  }
+ },
+ {
+  "epoch": 2,
+  "loss": 0.8174583815759228,
+  "val_card_auc": 0.7863111111111111,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.686,
+   "digit_edit": 0.961,
+   "field_retype": 0.888,
+   "field_splice": 0.872,
+   "photo_blend": 0.883,
+   "photo_swap": 0.887
+  }
+ },
+ {
+  "epoch": 3,
+  "loss": 0.7477989264988496,
+  "val_card_auc": 0.828561111111111,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.776,
+   "digit_edit": 0.966,
+   "field_retype": 0.943,
+   "field_splice": 0.907,
+   "photo_blend": 0.823,
+   "photo_swap": 0.863
+  }
+ },
+ {
+  "epoch": 4,
+  "loss": 0.6887942496257993,
+  "val_card_auc": 0.8600055555555555,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.858,
+   "digit_edit": 0.984,
+   "field_retype": 0.943,
+   "field_splice": 0.899,
+   "photo_blend": 0.892,
+   "photo_swap": 0.899
+  }
+ },
+ {
+  "epoch": 5,
+  "loss": 0.6353102754658452,
+  "val_card_auc": 0.8726499999999999,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.884,
+   "digit_edit": 0.99,
+   "field_retype": 0.944,
+   "field_splice": 0.896,
+   "photo_blend": 0.879,
+   "photo_swap": 0.929
+  }
+ },
+ {
+  "epoch": 6,
+  "loss": 0.5904013077097554,
+  "val_card_auc": 0.881261111111111,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.888,
+   "digit_edit": 0.987,
+   "field_retype": 0.953,
+   "field_splice": 0.904,
+   "photo_blend": 0.915,
+   "photo_swap": 0.94
+  }
+ },
+ {
+  "epoch": 7,
+  "loss": 0.5657087929329382,
+  "val_card_auc": 0.8877499999999998,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.891,
+   "digit_edit": 0.988,
+   "field_retype": 0.952,
+   "field_splice": 0.905,
+   "photo_blend": 0.922,
+   "photo_swap": 0.944
+  }
+ }
+]

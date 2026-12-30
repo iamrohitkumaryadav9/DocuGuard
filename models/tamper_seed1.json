@@ -1,0 +1,106 @@
+[
+ {
+  "epoch": 0,
+  "loss": 1.2327980440790935,
+  "val_card_auc": 0.6928333333333333,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.705,
+   "digit_edit": 0.725,
+   "field_retype": 0.846,
+   "field_splice": 0.796,
+   "photo_blend": 0.737,
+   "photo_swap": 0.787
+  }
+ },
+ {
+  "epoch": 1,
+  "loss": 0.9605212340248711,
+  "val_card_auc": 0.7386611111111112,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.578,
+   "digit_edit": 0.835,
+   "field_retype": 0.915,
+   "field_splice": 0.858,
+   "photo_blend": 0.827,
+   "photo_swap": 0.832
+  }
+ },
+ {
+  "epoch": 2,
+  "loss": 0.8314021490685951,
+  "val_card_auc": 0.7825944444444445,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.655,
+   "digit_edit": 0.932,
+   "field_retype": 0.932,
+   "field_splice": 0.901,
+   "photo_blend": 0.876,
+   "photo_swap": 0.93
+  }
+ },
+ {
+  "epoch": 3,
+  "loss": 0.7502255655836583,
+  "val_card_auc": 0.8293944444444445,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.749,
+   "digit_edit": 0.97,
+   "field_retype": 0.957,
+   "field_splice": 0.9,
+   "photo_blend": 0.891,
+   "photo_swap": 0.907
+  }
+ },
+ {
+  "epoch": 4,
+  "loss": 0.6897783994491565,
+  "val_card_auc": 0.8336722222222221,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.819,
+   "digit_edit": 0.967,
+   "field_retype": 0.941,
+   "field_splice": 0.906,
+   "photo_blend": 0.91,
+   "photo_swap": 0.933
+  }
+ },
+ {
+  "epoch": 5,
+  "loss": 0.6325743739734964,
+  "val_card_auc": 0.8570944444444444,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.842,
+   "digit_edit": 0.98,
+   "field_retype": 0.935,
+   "field_splice": 0.906,
+   "photo_blend": 0.924,
+   "photo_swap": 0.934
+  }
+ },
+ {
+  "epoch": 6,
+  "loss": 0.5861971992455686,
+  "val_card_auc": 0.8833944444444445,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.866,
+   "digit_edit": 0.986,
+   "field_retype": 0.948,
+   "field_splice": 0.908,
+   "photo_blend": 0.92,
+   "photo_swap": 0.935
+  }
+ },
+ {
+  "epoch": 7,
+  "loss": 0.5619148185130455,
+  "val_card_auc": 0.8853888888888889,
+  "val_tile_auc_by_attack": {
+   "digit_copy_move": 0.861,
+   "digit_edit": 0.986,
+   "field_retype": 0.951,
+   "field_splice": 0.914,
+   "photo_blend": 0.924,
+   "photo_swap": 0.928
+  }
+ }
+]
